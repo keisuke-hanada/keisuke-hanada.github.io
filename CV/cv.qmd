@@ -1,7 +1,7 @@
 ---
 title: "Curriculum Vitae"
 author: "Keisuke Hanada"
-date: "2026-08-20"
+date: "2026-09-02"
 format:
   pdf:
     pdf-engine: lualatex
@@ -29,7 +29,8 @@ output-file: "cv.pdf"
 
 ## Working Experience
 
-- **Apr. 2025-Present** Assistant Professor, Faculty of Medicine, Wakayama Medical University
+- **Sep. 2026-Present** Lecturer, Faculty of Medicine, Wakayama Medical University
+- **Apr. 2025-Aug. 2026** Assistant Professor, Faculty of Medicine, Wakayama Medical University
 - **Apr. 2024-Mar. 2025** Specially Appointed Assistant Professor (Full Time), Graduate School of Engineering Science, Osaka University
 - **Apr. 2019-Feb. 2024** Biostatistician, Biometrics Department, Kyowa Kirin Co., Ltd.
 

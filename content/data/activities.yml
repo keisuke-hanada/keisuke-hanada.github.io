@@ -2,10 +2,22 @@ items:
   - id: employment-wmu
     type: employment
     current: true
-    start: 2025-04
+    start: 2026-09
     end:
-    period-en: Apr. 2025-Present
-    period-ja: 2025年4月-現在
+    period-en: Sep. 2026-Present
+    period-ja: 2026年9月-現在
+    title-en: Lecturer
+    title-ja: 講師
+    details-en: Faculty of Medicine, Wakayama Medical University
+    details-ja: 和歌山県立医科大学 医学部 医療統計学講座
+    channels: [background, cv]
+
+  - id: employment-wmu-assistant-professor
+    type: employment
+    start: 2025-04
+    end: 2026-08
+    period-en: Apr. 2025-Aug. 2026
+    period-ja: 2025年4月-2026年8月
     title-en: Assistant Professor
     title-ja: 助教
     details-en: Faculty of Medicine, Wakayama Medical University

@@ -1,21 +1,27 @@
 - id: employment-wmu
-  title: Assistant Professor
+  title: Lecturer
   details: Faculty of Medicine, Wakayama Medical University
-  period: Apr. 2025-Present
+  period: Sep. 2026-Present
   section: employment
   order: 1
+- id: employment-wmu-assistant-professor
+  title: Assistant Professor
+  details: Faculty of Medicine, Wakayama Medical University
+  period: Apr. 2025-Aug. 2026
+  section: employment
+  order: 2
 - id: employment-osaka
   title: Specially Appointed Assistant Professor (Full Time)
   details: Graduate School of Engineering Science, Osaka University
   period: Apr. 2024-Mar. 2025
   section: employment
-  order: 2
+  order: 3
 - id: employment-kyowa-kirin
   title: Biostatistician
   details: Biometrics Department, Kyowa Kirin Co., Ltd.
   period: Apr. 2019-Feb. 2024
   section: employment
-  order: 3
+  order: 4
 - id: education-shiga-phd
   title: Ph.D. in Data Science
   details: Graduate School of Data Science, Shiga University; supervisor, Prof. Tomoyuki

@@ -1,21 +1,27 @@
 - id: employment-wmu
-  title: 助教
+  title: 講師
   details: 和歌山県立医科大学 医学部 医療統計学講座
-  period: 2025年4月-現在
+  period: 2026年9月-現在
   section: employment
   order: 1
+- id: employment-wmu-assistant-professor
+  title: 助教
+  details: 和歌山県立医科大学 医学部 医療統計学講座
+  period: 2025年4月-2026年8月
+  section: employment
+  order: 2
 - id: employment-osaka
   title: 特任助教（常勤）
   details: 大阪大学 大学院基礎工学研究科 システム創成専攻 数理科学領域
   period: 2024年4月-2025年3月
   section: employment
-  order: 2
+  order: 3
 - id: employment-kyowa-kirin
   title: Biostatistician
   details: 協和キリン株式会社 バイオメトリックス部
   period: 2019年4月-2024年2月
   section: employment
-  order: 3
+  order: 4
 - id: education-shiga-phd
   title: 博士（データサイエンス）
   details: 滋賀大学 大学院データサイエンス研究科（指導教員：杉本知之 先生）

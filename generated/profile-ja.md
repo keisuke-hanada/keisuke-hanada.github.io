@@ -2,7 +2,7 @@
 
 博士（データサイエンス）、滋賀大学 大学院データサイエンス研究科（指導教員：杉本知之 先生）
 
-和歌山県立医科大学 医学部 医療統計学講座、助教
+和歌山県立医科大学 医学部 医療統計学講座、講師
 
 - [Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=wJaRF3oAAAAJ)
 - [researchmap](https://researchmap.jp/k_hanada)

@@ -2,7 +2,7 @@ I am a statistician specializing in survival analysis and meta-analysis. I study
 
 Ph.D. in Data Science, Graduate School of Data Science, Shiga University; supervisor, Prof. Tomoyuki Sugimoto
 
-Assistant Professor, Faculty of Medicine, Wakayama Medical University
+Lecturer, Faculty of Medicine, Wakayama Medical University
 
 - [Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=wJaRF3oAAAAJ)
 - [researchmap](https://researchmap.jp/k_hanada)

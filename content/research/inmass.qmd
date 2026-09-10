@@ -2,23 +2,28 @@
 id: inmass
 record-type: research
 kind: publication
-status: accepted
+status: published
 category: methodological
 language: en
-date: 2026-08-06
+researchmap-id: 51532780
+date: 2026-09-07
 year: 2026
-year-display: 2026+
-title-en: Integrate Meta-analysis into Specific Study (InMASS) for Estimating Target-Population Average Treatment Effect
+title-en: Integrating Meta‐Analysis Into a Specific Study (InMASS) for Estimating the Target‐Population Average Treatment Effect
 title-ja: 特定の研究へのメタアナリシス統合（InMASS）による対象集団平均治療効果の推定
 authors-en: "{self}, & Kojima, M."
-publication-en: "*Biometrical Journal*, accepted"
-publication-ja: "*Biometrical Journal*, accepted"
+publication-en: "*Biometrical Journal*, 68(5)"
+publication-ja: "*Biometrical Journal*, 68(5)"
 description-en: We propose a method that uses meta-analysis to estimate the average treatment effect in a target population represented by a specific study.
 description-ja: 興味のある試験における平均治療効果の推定のために、メタアナリシスを活用する方法を提案しました。
 channels: [research, cv]
 links:
+  paper: https://onlinelibrary.wiley.com/doi/10.1002/bimj.70169
+  doi: https://doi.org/10.1002/bimj.70169
   arxiv: https://arxiv.org/abs/2503.21091
 news:
+  - date: 2026-09-07
+    en: Our InMASS paper with Kojima was published in Biometrical Journal.
+    ja: 小島先生との共著論文「InMASS」がBiometrical Journalに掲載されました。
   - date: 2026-08-06
     en: Our paper with Kojima was accepted in Biometrical Journal.
     ja: 小島先生との共著論文がBiometrical Journalに採択されました。

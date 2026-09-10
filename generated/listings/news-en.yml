@@ -1,3 +1,27 @@
+- id: cancer-trial-race-region-2026-09-09
+  title: Our paper with Hirano and Maeda on race and trial region changes in cancer
+    clinical trials was published in Frontiers in Medicine.
+  date: '2026-09-09'
+  href: /research.html
+  category: research
+- id: dose-insertion-2026-09-09
+  title: Our paper on mid-trial dose insertion with Kojima, Yamada, Sunami, and Takeda
+    was published in Statistics in Medicine.
+  date: '2026-09-09'
+  href: /research.html
+  category: research
+- id: inmass-2026-09-07
+  title: Our InMASS paper with Kojima was published in Biometrical Journal.
+  date: '2026-09-07'
+  href: /research.html
+  category: research
+- id: talk-jjss-2026-km-curves-2026-09-07
+  title: I presented on meta-analysis of survival functions based on Kaplan-Meier
+    curves with limited risk set information at the Japanese Joint Statistical Meeting
+    2026.
+  date: '2026-09-07'
+  href: /research.html
+  category: talk
 - id: meta-glmm-2026-08-19
   title: Our paper with Sugimoto was published in Biometrics.
   date: '2026-08-19'

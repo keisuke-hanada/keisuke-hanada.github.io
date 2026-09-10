@@ -1,10 +1,37 @@
+- id: dose-insertion
+  title: Hybrid Non‐Informative and Informative Prior Model‐Assisted Designs for Mid‐Trial
+    Dose Insertion
+  section: publication
+  date: '2026-09-09'
+  order: 1
+  display-number: 9
+  citation-html: Kojima, M., Yamada, K., Sunami, H., Takeda, K., &amp; <u>Hanada,
+    K.</u> (2026). Hybrid Non‐Informative and Informative Prior Model‐Assisted Designs
+    for Mid‐Trial Dose Insertion. <em>Statistics in Medicine</em>, 45(20-22).
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://onlinelibrary.wiley.com/doi/10.1002/sim.70733">論文</a>,
+    <a href="https://doi.org/10.1002/sim.70733">DOI</a>, <a href="https://arxiv.org/abs/2602.17995">arXiv</a>]</span>
+- id: inmass
+  title: Integrating Meta‐Analysis Into a Specific Study (InMASS) for Estimating the
+    Target‐Population Average Treatment Effect
+  section: publication
+  date: '2026-09-07'
+  order: 2
+  display-number: 8
+  citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2026). Integrating Meta‐Analysis
+    Into a Specific Study (InMASS) for Estimating the Target‐Population Average Treatment
+    Effect. <em>Biometrical Journal</em>, 68(5).
+  description-html: We propose a method that uses meta-analysis to estimate the average
+    treatment effect in a target population represented by a specific study.
+  links-html: <span class="research-links">[<a href="https://onlinelibrary.wiley.com/doi/10.1002/bimj.70169">論文</a>,
+    <a href="https://doi.org/10.1002/bimj.70169">DOI</a>, <a href="https://arxiv.org/abs/2503.21091">arXiv</a>]</span>
 - id: meta-glmm
   title: 'Random-effects meta-analysis via generalized linear mixed models: A Bartlett-corrected
     approach for few studies'
   section: publication
   date: '2026-08-19'
-  order: 1
-  display-number: 8
+  order: 3
+  display-number: 7
   citation-html: '<u>Hanada, K.</u>, &amp; Sugimoto, T. (2026). Random-effects meta-analysis
     via generalized linear mixed models: A Bartlett-corrected approach for few studies.
     <em>Biometrics</em>, 82(3), ujag148.'
@@ -14,24 +41,11 @@
   links-html: <span class="research-links">[<a href="https://academic.oup.com/biometrics/article/doi/10.1093/biomtc/ujag148/8764040">論文</a>,
     <a href="https://doi.org/10.1093/biomtc/ujag148">DOI</a>, <a href="https://arxiv.org/abs/2508.08758">arXiv</a>,
     <a href="https://github.com/keisuke-hanada/metaGLMM">GitHub</a>]</span>
-- id: inmass
-  title: Integrate Meta-analysis into Specific Study (InMASS) for Estimating Target-Population
-    Average Treatment Effect
-  section: publication
-  date: '2026-08-06'
-  order: 2
-  display-number: 7
-  citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2026+). Integrate Meta-analysis
-    into Specific Study (InMASS) for Estimating Target-Population Average Treatment
-    Effect. <em>Biometrical Journal</em>, accepted.
-  description-html: We propose a method that uses meta-analysis to estimate the average
-    treatment effect in a target population represented by a specific study.
-  links-html: <span class="research-links">[<a href="https://arxiv.org/abs/2503.21091">arXiv</a>]</span>
 - id: random-effect-rmst
   title: Random Effect Restricted Mean Survival Time Model
   section: publication
   date: '2026-04-17'
-  order: 3
+  order: 4
   display-number: 6
   citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2026). Random Effect Restricted
     Mean Survival Time Model. <em>Journal of Biopharmaceutical Statistics</em>, 1-16.
@@ -44,7 +58,7 @@
     probability weighting
   section: publication
   date: '2026-02-10'
-  order: 4
+  order: 5
   display-number: 5
   citation-html: Kojima, M., Orihara, S., <u>Hanada, K.</u>, &amp; Ohigashi, T. (2026).
     Sample size re-estimation in blinded hybrid-control design using inverse probability
@@ -57,7 +71,7 @@
     non-inferiority and equivalence trials
   section: publication
   date: '2025-10-03'
-  order: 5
+  order: 6
   display-number: 4
   citation-html: Kojima, M., Mano, H., Yamada, K., <u>Hanada, K.</u>, Tanaka, Y.,
     &amp; Moriya, J. (2025). Adjusting confidence intervals under covariate-adaptive
@@ -71,7 +85,7 @@
   title: イベント時間アウトカムに対する個人データ復元と要約統計量に基づくメタアナリシスとその性能
   section: publication
   date: '2024-07-14'
-  order: 6
+  order: 7
   display-number: 3
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2024). イベント時間アウトカムに対する個人データ復元と要約統計量に基づくメタアナリシスとその性能.
     『計量生物学』45(1), 115-131.
@@ -83,7 +97,7 @@
     time
   section: publication
   date: '2024-01-31'
-  order: 7
+  order: 8
   display-number: 2
   citation-html: <u>Hanada, K.</u>, Moriya, J., &amp; Kojima, M. (2024). Comparison
     of baseline covariate adjustment methods for restricted mean survival time. <em>Contemporary
@@ -96,7 +110,7 @@
     meta-analysis
   section: publication
   date: '2023-04-01'
-  order: 8
+  order: 9
   display-number: 1
   citation-html: <u>Hanada, K.</u>, &amp; Sugimoto, T. (2023). Inference using an
     exact distribution of test statistic for random-effects meta-analysis. <em>Annals
@@ -105,12 +119,26 @@
     meta-analysis and study its use for testing and interval estimation.
   links-html: <span class="research-links">[<a href="https://link.springer.com/article/10.1007/s10463-022-00844-4">論文</a>,
     <a href="https://doi.org/10.1007/s10463-022-00844-4">DOI</a>]</span>
+- id: cancer-trial-race-region
+  title: Race and trial region changes in cancer clinical trials between 2013 and
+    2024
+  section: medical
+  date: '2026-09-09'
+  order: 1
+  display-number: 7
+  citation-html: Hirano, S., <u>Hanada, K.</u>, &amp; Maeda, H. (2026). Race and trial
+    region changes in cancer clinical trials between 2013 and 2024. <em>Frontiers
+    in Medicine</em>, 13, 1894533.
+  description-html: We examined changes in racial representation and trial regions
+    in cancer clinical trials supporting FDA drug approvals between 2013 and 2024.
+  links-html: <span class="research-links">[<a href="https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1894533/full">論文</a>,
+    <a href="https://doi.org/10.3389/fmed.2026.1894533">DOI</a>]</span>
 - id: pancreatic-stent-outcomes
   title: Impact of Stent Type on Surgical Outcomes in Pancreatic Cancer Patients Undergoing
     Preoperative Biliary Drainage
   section: medical
   date: '2026-07-11'
-  order: 1
+  order: 2
   display-number: 6
   citation-html: Tamura, T., Matsumori, T., Nishikawa, Y., Kitagawa, K., Nagai, M.,
     Shimizu, A., Matsumoto, I., Masuda, A., Sakai, A., Yamai, T., Tomokuni, A., Ikeura,
@@ -129,7 +157,7 @@
     and Immunohistochemical Profiles in Relation to VHL Allelic Status'
   section: medical
   date: '2026-01-01'
-  order: 2
+  order: 3
   display-number: 5
   citation-html: 'Sagan, K., Kojima, F., Matsuzaki, I., <u>Hanada, K.</u>, Musangile,
     F. Y., Nakamoto, T., Hayashi, H., Ohe, C., Ohashi, R., Nagashima, Y., Kohjimoto,
@@ -143,7 +171,7 @@
     Mutation in Amyotrophic Lateral Sclerosis
   section: medical
   date: '2026-01-01'
-  order: 3
+  order: 4
   display-number: 4
   citation-html: Nakayama, Y., Kume, K., Baba, T., Ayaki, T., <u>Hanada, K.</u>, Miyamoto,
     K., Inoue, N., Kawakami, H., &amp; Ito, H. (2026). Neuropathological and Molecular
@@ -157,7 +185,7 @@
     score-matched analysis'
   section: medical
   date: '2026-01-01'
-  order: 4
+  order: 5
   display-number: 3
   citation-html: 'Kitadani, J., Hayata, K., Goda, T., Tominaga, S., Fukuda, N., Nakai,
     T., Nagano, S., <u>Hanada, K.</u>, &amp; Kawai, M. (2026). Impact of intraoperative
@@ -172,7 +200,7 @@
     Nab-Paclitaxel for Unresectable Pancreatic Cancer
   section: medical
   date: '2026-01-01'
-  order: 5
+  order: 6
   display-number: 2
   citation-html: Itonaga, M., Ashida, R., Tamura, T., Yamashita, Y., Kawaji, Y., Shishimoto,
     T., Morishita, M., <u>Hanada, K.</u>, Kojima, F., &amp; Kitano, M. (2026). Comparison
@@ -187,7 +215,7 @@
     review and meta-analysis'
   section: medical
   date: '2025-06-03'
-  order: 6
+  order: 7
   display-number: 1
   citation-html: 'Hirano, S., <u>Hanada, K.</u>, &amp; Maeda, H. (2025). Potential
     surrogate endpoint for B-cell hematologic malignancy: A systematic review and
@@ -200,7 +228,7 @@
   section: preprint
   date: '2026-07-29'
   order: 1
-  display-number: 5
+  display-number: 4
   citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2026). Covariate-Adaptive Sample
     Size Re-estimation for Population-Standardized Historical Control Designs in Single-Arm
     Trials. <em>arXiv preprint</em> arXiv:2607.25159, submitted.
@@ -213,30 +241,18 @@
   section: preprint
   date: '2026-04-03'
   order: 2
-  display-number: 4
+  display-number: 3
   citation-html: <u>Hanada, K.</u>, Shimokawa, T., &amp; Maruo, K. (2026). Differentially
     Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood
     Reconstruction. <em>arXiv preprint</em> arXiv:2604.00410, submitted.
   description-html: We propose differentially private linear mixed-model inference
     based only on facility-level summaries and study the privacy-accuracy tradeoff.
   links-html: <span class="research-links">[<a href="https://arxiv.org/abs/2604.00410">arXiv</a>]</span>
-- id: dose-insertion
-  title: Hybrid Non-informative and Informative Prior Model-assisted Designs for Mid-trial
-    Dose Insertion
-  section: preprint
-  date: '2026-02-20'
-  order: 3
-  display-number: 3
-  citation-html: Yamada, K., Sunami, H., Takeda, K., <u>Hanada, K.</u>, &amp; Kojima,
-    M. (2026). Hybrid Non-informative and Informative Prior Model-assisted Designs
-    for Mid-trial Dose Insertion. <em>arXiv preprint</em> arXiv:2602.17995, submitted.
-  description-html: ''
-  links-html: <span class="research-links">[<a href="https://arxiv.org/abs/2602.17995">arXiv</a>]</span>
 - id: basket-trajectories
   title: A Clustering Approach for Basket Trials Based on Treatment Response Trajectories
   section: preprint
   date: '2025-11-14'
-  order: 4
+  order: 3
   display-number: 2
   citation-html: Kojima, M., <u>Hanada, K.</u>, &amp; Sato, A. (2025). A Clustering
     Approach for Basket Trials Based on Treatment Response Trajectories. <em>arXiv
@@ -248,7 +264,7 @@
     Survival Time
   section: preprint
   date: '2024-06-11'
-  order: 5
+  order: 4
   display-number: 1
   citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2024). Bayesian Parametric Methods
     for Deriving Distribution of Restricted Mean Survival Time. <em>arXiv preprint</em>
@@ -315,11 +331,21 @@
     <em>The VI-th International Symposium on Biopharmaceutical Statistics</em>, Kyoto.
   description-html: ''
   links-html: ''
+- id: talk-jjss-2026-km-curves
+  title: 限られたリスク集合情報を伴うKaplan-Meier曲線に基づく生存関数のメタアナリシス
+  section: conference-domestic
+  date: '2026-09-07'
+  order: 1
+  display-number: 16
+  citation-html: <u>花田 圭佑</u> (2026). 限られたリスク集合情報を伴うKaplan-Meier曲線に基づく生存関数のメタアナリシス.
+    <em>2026年度統計関連学会連合大会</em>.
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://researchmap.jp/k_hanada/presentations/54889837">大会サイト</a>]</span>
 - id: talk-jscs-2026-km-curves
   title: Kaplan-Meier曲線図の統合による生存時間メタアナリシス
   section: conference-domestic
   date: '2026-06-06'
-  order: 1
+  order: 2
   display-number: 15
   citation-html: <u>花田 圭佑</u> (2026). Kaplan-Meier曲線図の統合による生存時間メタアナリシス. <em>日本計算機統計学会
     第40回大会</em>.
@@ -329,7 +355,7 @@
   title: 線形混合モデルに対するlossless one-shot連合学習とプライバシー保護
   section: conference-domestic
   date: '2026-05-16'
-  order: 2
+  order: 3
   display-number: 14
   citation-html: <u>花田 圭佑</u>、下川 敏雄、丸尾 和司 (2026). 線形混合モデルに対するlossless one-shot連合学習とプライバシー保護.
     <em>2026年度日本計量生物学会年会</em>.
@@ -339,7 +365,7 @@
   title: 線形混合モデルに対する差分プライベートな分散型回帰分析
   section: conference-domestic
   date: '2026-02-13'
-  order: 3
+  order: 4
   display-number: 13
   citation-html: <u>Hanada, K.</u> (2026). 線形混合モデルに対する差分プライベートな分散型回帰分析. 大分統計談話会 第73回大会.
   description-html: ''
@@ -348,7 +374,7 @@
   title: 少数試験に対する一般化線形ランダム効果メタアナリシスの推測
   section: conference-domestic
   date: '2025-11-28'
-  order: 4
+  order: 5
   display-number: 12
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2025). 少数試験に対する一般化線形ランダム効果メタアナリシスの推測. <em>科研費シンポジウム「データサイエンスの分野横断的基盤と実践の総合的探求」</em>.
   description-html: ''
@@ -357,7 +383,7 @@
   title: 試験数が少ない場合の一般化線形ランダム効果メタアナリシス
   section: conference-domestic
   date: '2025-09-09'
-  order: 5
+  order: 6
   display-number: 11
   citation-html: <u>花田 圭佑</u> (2025). 試験数が少ない場合の一般化線形ランダム効果メタアナリシス. <em>2025年度統計関連学会連合大会</em>.
   description-html: ''
@@ -366,7 +392,7 @@
   title: 臨床試験における治療効果の推定のためのメタアナリシスの活用
   section: conference-domestic
   date: '2025-05-15'
-  order: 6
+  order: 7
   display-number: 10
   citation-html: <u>花田 圭佑</u>、小島 将裕 (2025). 臨床試験における治療効果の推定のためのメタアナリシスの活用. <em>2025年度日本計量生物学会年会</em>.
   description-html: ''
@@ -375,7 +401,7 @@
   title: メタアナリシスでの平均治療効果と試験間分散の同時分布とその活用
   section: conference-domestic
   date: '2024-12-04'
-  order: 7
+  order: 8
   display-number: 9
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2024). メタアナリシスでの平均治療効果と試験間分散の同時分布とその活用. <em>第7回
     かごしまデータ科学シンポジウム</em>.
@@ -385,7 +411,7 @@
   title: Random Effect Restricted Mean Survival Time Model
   section: conference-domestic
   date: '2024-09-04'
-  order: 8
+  order: 9
   display-number: 8
   citation-html: <u>花田 圭佑</u>、小島 将裕 (2024). Random Effect Restricted Mean Survival
     Time Model. <em>2024年度統計関連学会連合大会</em>.
@@ -395,7 +421,7 @@
   title: 少数試験メタアナリシスでの分散推定
   section: conference-domestic
   date: '2024-05-24'
-  order: 9
+  order: 10
   display-number: 7
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2024). 少数試験メタアナリシスでの分散推定. <em>日本計算機統計学会第38回大会</em>.
   description-html: ''
@@ -404,7 +430,7 @@
   title: イベント時間アウトカムの個人データ復元とメタアナリシス
   section: conference-domestic
   date: '2023-12-09'
-  order: 10
+  order: 11
   display-number: 6
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2023). イベント時間アウトカムの個人データ復元とメタアナリシス. <em>第5回かごしまデータ科学シンポジウム</em>.
   description-html: ''
@@ -413,7 +439,7 @@
   title: 制限付き平均生存時間（RMST）の共変量調整法の比較
   section: conference-domestic
   date: '2023-09-07'
-  order: 11
+  order: 12
   display-number: 5
   citation-html: <u>花田 圭佑</u>、守屋 順之、小島 将裕 (2023). 制限付き平均生存時間（RMST）の共変量調整法の比較. <em>2023年度統計関連学会連合大会</em>.
   description-html: ''
@@ -422,7 +448,7 @@
   title: イベント数が少ないもとでの二値メタアナリシスの推測
   section: conference-domestic
   date: '2022-12-10'
-  order: 12
+  order: 13
   display-number: 4
   citation-html: <u>花田 圭佑</u> (2022). イベント数が少ないもとでの二値メタアナリシスの推測. <em>第3回かごしまデータ科学シンポジウム</em>.
   description-html: ''
@@ -431,7 +457,7 @@
   title: 試験数が少ない場合のランダム効果メタアナリシスの非漸近的性質
   section: conference-domestic
   date: '2019-11-30'
-  order: 13
+  order: 14
   display-number: 3
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2019). 試験数が少ない場合のランダム効果メタアナリシスの非漸近的性質. <em>日本計算機統計学会第33回シンポジウム</em>.
   description-html: ''
@@ -440,7 +466,7 @@
   title: ランダム効果DL層別解析における標本分布
   section: conference-domestic
   date: '2018-11-10'
-  order: 14
+  order: 15
   display-number: 2
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2018). ランダム効果DL層別解析における標本分布. <em>日本計算機統計学会第32回シンポジウム</em>.
   description-html: ''
@@ -449,7 +475,7 @@
   title: 正規母集団におけるランダム効果層別解析における標本分布
   section: conference-domestic
   date: '2018-02-08'
-  order: 15
+  order: 16
   display-number: 1
   citation-html: <u>花田 圭佑</u>、杉本 知之 (2018). 正規母集団におけるランダム効果層別解析における標本分布. <em>大分統計談話会第57回大会</em>.
   description-html: ''

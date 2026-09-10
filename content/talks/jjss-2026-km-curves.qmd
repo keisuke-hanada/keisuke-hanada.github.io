@@ -1,0 +1,25 @@
+---
+id: talk-jjss-2026-km-curves
+record-type: talk
+kind: conference
+scope: domestic
+presentation-type: oral
+status: presented
+researchmap-id: 54889837
+date: 2026-09-07
+year: 2026
+language: ja
+title-en: Meta-Analysis of Survival Functions Based on Kaplan-Meier Curves with Limited Risk Set Information
+title-ja: 限られたリスク集合情報を伴うKaplan-Meier曲線に基づく生存関数のメタアナリシス
+authors-en: "{self}"
+authors-ja: "{self-ja}"
+publication-en: "*Japanese Joint Statistical Meeting 2026*"
+publication-ja: "*2026年度統計関連学会連合大会*"
+channels: [research, cv]
+links:
+  event: https://researchmap.jp/k_hanada/presentations/54889837
+news:
+  - date: 2026-09-07
+    en: I presented on meta-analysis of survival functions based on Kaplan-Meier curves with limited risk set information at the Japanese Joint Statistical Meeting 2026.
+    ja: 2026年度統計関連学会連合大会で「限られたリスク集合情報を伴うKaplan-Meier曲線に基づく生存関数のメタアナリシス」について発表しました。
+---

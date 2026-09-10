@@ -1,0 +1,23 @@
+---
+id: cancer-trial-race-region
+record-type: research
+kind: publication
+status: published
+category: clinical
+language: en
+researchmap-id: 54889785
+date: 2026-09-09
+year: 2026
+title-en: Race and trial region changes in cancer clinical trials between 2013 and 2024
+authors-en: "Hirano, S., {self}, & Maeda, H."
+publication-en: "*Frontiers in Medicine*, 13, 1894533"
+description-en: We examined changes in racial representation and trial regions in cancer clinical trials supporting FDA drug approvals between 2013 and 2024.
+channels: [research, cv]
+links:
+  paper: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1894533/full
+  doi: https://doi.org/10.3389/fmed.2026.1894533
+news:
+  - date: 2026-09-09
+    en: Our paper with Hirano and Maeda on race and trial region changes in cancer clinical trials was published in Frontiers in Medicine.
+    ja: 平野先生、前田先生との共著論文（がん臨床試験における人種構成と実施地域の変化）がFrontiers in Medicineに掲載されました。
+---

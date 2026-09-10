@@ -1,21 +1,27 @@
 ---
 id: dose-insertion
 record-type: research
-kind: preprint
-status: submitted
+kind: publication
+status: published
 category: methodological
 language: en
-date: 2026-02-20
+researchmap-id: 52284206
+date: 2026-09-09
 year: 2026
-title-en: Hybrid Non-informative and Informative Prior Model-assisted Designs for Mid-trial Dose Insertion
+title-en: Hybrid Non‐Informative and Informative Prior Model‐Assisted Designs for Mid‐Trial Dose Insertion
 title-ja: 試験途中の用量追加に対する非情報・情報事前分布を組み合わせたモデル支援デザイン
-authors-en: "Yamada, K., Sunami, H., Takeda, K., {self}, & Kojima, M."
-publication-en: "*arXiv preprint* arXiv:2602.17995, submitted"
-publication-ja: "*arXiv preprint* arXiv:2602.17995, submitted"
+authors-en: "Kojima, M., Yamada, K., Sunami, H., Takeda, K., & {self}"
+publication-en: "*Statistics in Medicine*, 45(20-22)"
+publication-ja: "*Statistics in Medicine*, 45(20-22)"
 channels: [research, cv]
 links:
+  paper: https://onlinelibrary.wiley.com/doi/10.1002/sim.70733
+  doi: https://doi.org/10.1002/sim.70733
   arxiv: https://arxiv.org/abs/2602.17995
 news:
+  - date: 2026-09-09
+    en: Our paper on mid-trial dose insertion with Kojima, Yamada, Sunami, and Takeda was published in Statistics in Medicine.
+    ja: 小島先生、山田先生、角南先生、武田先生との共著論文（試験途中の用量追加デザイン）がStatistics in Medicineに掲載されました。
   - date: 2026-02-20
     en: Our paper with Yamada, Sunami, Takeda, and Kojima was published on arXiv.
     ja: 山田先生、角南先生、武田先生、小島先生との共著論文をarXivで公開しました。

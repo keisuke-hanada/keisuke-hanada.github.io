@@ -1,0 +1,16 @@
+---
+id: mmrm-mnar
+record-type: research
+kind: preprint
+status: preprint
+category: methodological
+language: en
+date: 2026-09-19
+year: 2026
+title-en: Validity of MMRM-based hypothesis testing under missing-not-at-random mechanisms
+authors-en: "Maruo, K., Ishii, R., Yamaguchi, Y., {self}, Isogawa, N., & Gosho, M."
+publication-en: "*arXiv preprint* arXiv:2609.22686"
+channels: [research, cv]
+links:
+  arxiv: https://arxiv.org/abs/2609.22686
+---

@@ -171,12 +171,14 @@ items:
       - Journal of the Japan Statistical Society, Japanese Issue
       - BMC Medical Research Methodology
       - Research Synthesis Methods
+      - Proceedings of the Institute of Statistical Mathematics
     details-ja:
       - Japanese Journal of Statistics and Data Science
       - "Journal of the Royal Statistical Society: Series C (Applied Statistics)"
       - Journal of the Japan Statistical Society, Japanese Issue
       - BMC Medical Research Methodology
       - Research Synthesis Methods
+      - 統計数理（Proceedings of the Institute of Statistical Mathematics）
     channels: [cv]
 
   - id: website-created

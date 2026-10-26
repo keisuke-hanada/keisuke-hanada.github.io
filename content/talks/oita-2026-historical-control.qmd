@@ -1,0 +1,21 @@
+---
+id: talk-oita-2026-historical-control
+record-type: talk
+kind: conference
+scope: domestic
+presentation-type: oral
+status: presented
+researchmap-id: 55333180
+date: 2026-10-09
+year: 2026
+language: ja
+title-en: Covariate-adaptive sample size re-estimation in historical control trials
+title-ja: Historical control試験における共変量適応的症例数再設計
+authors-en: "{self}"
+authors-ja: "{self-ja}"
+publication-en: The 74th Oita Statistical Meeting
+publication-ja: 大分統計談話会・第74回大会
+channels: [research, cv]
+links:
+  event: https://researchmap.jp/k_hanada/presentations/55333180
+---

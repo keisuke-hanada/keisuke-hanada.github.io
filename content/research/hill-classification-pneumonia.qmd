@@ -1,0 +1,17 @@
+---
+id: hill-classification-pneumonia
+record-type: research
+kind: publication
+status: published
+category: clinical
+language: en
+researchmap-id: 54910689
+date: 2026-09-10
+year: 2026
+title-en: Hill Classification Predicts Postoperative Pneumonia After Minimally Invasive Distal Gastrectomy for Gastric Cancer
+authors-en: "Nagano, S., Kitadani, J., Hayata, K., Goda, T., Tominaga, S., Nakai, T., Fukuda, N., {self}, & Kawai, M."
+publication-en: "*World Journal of Surgery*"
+channels: [research, cv]
+links:
+  doi: https://doi.org/10.1002/wjs.70576
+---

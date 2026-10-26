@@ -1,0 +1,16 @@
+---
+id: noisy-label-calibration
+record-type: research
+kind: preprint
+status: preprint
+category: methodological
+language: en
+date: 2026-10-14
+year: 2026
+title-en: Noisy-Label Calibration with Multiple Unreliable Labels
+authors-en: "{self}, & Futami, F."
+publication-en: "*arXiv preprint* arXiv:2610.19543"
+channels: [research, cv]
+links:
+  arxiv: https://arxiv.org/abs/2610.19543
+---

@@ -122,12 +122,40 @@
     meta-analysis and study its use for testing and interval estimation.
   links-html: <span class="research-links">[<a href="https://link.springer.com/article/10.1007/s10463-022-00844-4">paper</a>,
     <a href="https://doi.org/10.1007/s10463-022-00844-4">DOI</a>]</span>
+- id: pancreatic-fibrosis-elastography
+  title: 'EUS Shear Wave Elastography for Assessing Pancreatic Fibrosis: An Exploratory
+    Study of Its Histological Correlation'
+  section: medical
+  date: '2026-10-05'
+  order: 1
+  display-number: 9
+  citation-html: 'Nakahata, A., Yamashita, Y., Kojima, F., Sugihara, Y., Ishihara,
+    T., Morishita, H., Shishimoto, T., Kawaji, Y., Tamura, T., Itonaga, M., Ashida,
+    R., Murata, S. I., <u>Hanada, K.</u>, Takeuchi, A., Shimizu, A., Kawai, M., &amp;
+    Kitano, M. (2026). EUS Shear Wave Elastography for Assessing Pancreatic Fibrosis:
+    An Exploratory Study of Its Histological Correlation. <em>Digestive Endoscopy</em>,
+    38(10), e70308.'
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://doi.org/10.1111/den.70308">DOI</a>]</span>
+- id: hill-classification-pneumonia
+  title: Hill Classification Predicts Postoperative Pneumonia After Minimally Invasive
+    Distal Gastrectomy for Gastric Cancer
+  section: medical
+  date: '2026-09-10'
+  order: 2
+  display-number: 8
+  citation-html: Nagano, S., Kitadani, J., Hayata, K., Goda, T., Tominaga, S., Nakai,
+    T., Fukuda, N., <u>Hanada, K.</u>, &amp; Kawai, M. (2026). Hill Classification
+    Predicts Postoperative Pneumonia After Minimally Invasive Distal Gastrectomy for
+    Gastric Cancer. <em>World Journal of Surgery</em>.
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://doi.org/10.1002/wjs.70576">DOI</a>]</span>
 - id: cancer-trial-race-region
   title: Race and trial region changes in cancer clinical trials between 2013 and
     2024
   section: medical
   date: '2026-09-09'
-  order: 1
+  order: 3
   display-number: 7
   citation-html: Hirano, S., <u>Hanada, K.</u>, &amp; Maeda, H. (2026). Race and trial
     region changes in cancer clinical trials between 2013 and 2024. <em>Frontiers
@@ -141,7 +169,7 @@
     Preoperative Biliary Drainage
   section: medical
   date: '2026-07-11'
-  order: 2
+  order: 4
   display-number: 6
   citation-html: Tamura, T., Matsumori, T., Nishikawa, Y., Kitagawa, K., Nagai, M.,
     Shimizu, A., Matsumoto, I., Masuda, A., Sakai, A., Yamai, T., Tomokuni, A., Ikeura,
@@ -160,7 +188,7 @@
     and Immunohistochemical Profiles in Relation to VHL Allelic Status'
   section: medical
   date: '2026-01-01'
-  order: 3
+  order: 5
   display-number: 5
   citation-html: 'Sagan, K., Kojima, F., Matsuzaki, I., <u>Hanada, K.</u>, Musangile,
     F. Y., Nakamoto, T., Hayashi, H., Ohe, C., Ohashi, R., Nagashima, Y., Kohjimoto,
@@ -174,7 +202,7 @@
     Mutation in Amyotrophic Lateral Sclerosis
   section: medical
   date: '2026-01-01'
-  order: 4
+  order: 6
   display-number: 4
   citation-html: Nakayama, Y., Kume, K., Baba, T., Ayaki, T., <u>Hanada, K.</u>, Miyamoto,
     K., Inoue, N., Kawakami, H., &amp; Ito, H. (2026). Neuropathological and Molecular
@@ -188,7 +216,7 @@
     score-matched analysis'
   section: medical
   date: '2026-01-01'
-  order: 5
+  order: 7
   display-number: 3
   citation-html: 'Kitadani, J., Hayata, K., Goda, T., Tominaga, S., Fukuda, N., Nakai,
     T., Nagano, S., <u>Hanada, K.</u>, &amp; Kawai, M. (2026). Impact of intraoperative
@@ -203,7 +231,7 @@
     Nab-Paclitaxel for Unresectable Pancreatic Cancer
   section: medical
   date: '2026-01-01'
-  order: 6
+  order: 8
   display-number: 2
   citation-html: Itonaga, M., Ashida, R., Tamura, T., Yamashita, Y., Kawaji, Y., Shishimoto,
     T., Morishita, M., <u>Hanada, K.</u>, Kojima, F., &amp; Kitano, M. (2026). Comparison
@@ -218,19 +246,51 @@
     review and meta-analysis'
   section: medical
   date: '2025-06-03'
-  order: 7
+  order: 9
   display-number: 1
   citation-html: 'Hirano, S., <u>Hanada, K.</u>, &amp; Maeda, H. (2025). Potential
     surrogate endpoint for B-cell hematologic malignancy: A systematic review and
     meta-analysis. <em>Scientific Reports</em>, 15, 19300.'
   description-html: ''
   links-html: <span class="research-links">[<a href="https://www.nature.com/articles/s41598-025-05053-6">paper</a>]</span>
+- id: functional-survival-meta
+  title: Functional meta-analysis of survival curves across reporting formats and
+    time points
+  section: preprint
+  date: '2026-10-20'
+  order: 1
+  display-number: 7
+  citation-html: <u>Hanada, K.</u> (2026). Functional meta-analysis of survival curves
+    across reporting formats and time points. <em>arXiv preprint</em> arXiv:2610.27601.
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://arxiv.org/abs/2610.27601">arXiv</a>]</span>
+- id: noisy-label-calibration
+  title: Noisy-Label Calibration with Multiple Unreliable Labels
+  section: preprint
+  date: '2026-10-14'
+  order: 2
+  display-number: 6
+  citation-html: <u>Hanada, K.</u>, &amp; Futami, F. (2026). Noisy-Label Calibration
+    with Multiple Unreliable Labels. <em>arXiv preprint</em> arXiv:2610.19543.
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://arxiv.org/abs/2610.19543">arXiv</a>]</span>
+- id: mmrm-mnar
+  title: Validity of MMRM-based hypothesis testing under missing-not-at-random mechanisms
+  section: preprint
+  date: '2026-09-19'
+  order: 3
+  display-number: 5
+  citation-html: Maruo, K., Ishii, R., Yamaguchi, Y., <u>Hanada, K.</u>, Isogawa,
+    N., &amp; Gosho, M. (2026). Validity of MMRM-based hypothesis testing under missing-not-at-random
+    mechanisms. <em>arXiv preprint</em> arXiv:2609.22686.
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://arxiv.org/abs/2609.22686">arXiv</a>]</span>
 - id: population-standardized-ssr
   title: Covariate-Adaptive Sample Size Re-estimation for Population-Standardized
     Historical Control Designs in Single-Arm Trials
   section: preprint
   date: '2026-07-29'
-  order: 1
+  order: 4
   display-number: 4
   citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2026). Covariate-Adaptive Sample
     Size Re-estimation for Population-Standardized Historical Control Designs in Single-Arm
@@ -243,7 +303,7 @@
     via Lossless Likelihood Reconstruction
   section: preprint
   date: '2026-04-03'
-  order: 2
+  order: 5
   display-number: 3
   citation-html: <u>Hanada, K.</u>, Shimokawa, T., &amp; Maruo, K. (2026). Differentially
     Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood
@@ -255,7 +315,7 @@
   title: A Clustering Approach for Basket Trials Based on Treatment Response Trajectories
   section: preprint
   date: '2025-11-14'
-  order: 3
+  order: 6
   display-number: 2
   citation-html: Kojima, M., <u>Hanada, K.</u>, &amp; Sato, A. (2025). A Clustering
     Approach for Basket Trials Based on Treatment Response Trajectories. <em>arXiv
@@ -267,7 +327,7 @@
     Survival Time
   section: preprint
   date: '2024-06-11'
-  order: 4
+  order: 7
   display-number: 1
   citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2024). Bayesian Parametric Methods
     for Deriving Distribution of Restricted Mean Survival Time. <em>arXiv preprint</em>
@@ -334,12 +394,22 @@
     <em>The VI-th International Symposium on Biopharmaceutical Statistics</em>, Kyoto.
   description-html: ''
   links-html: ''
+- id: talk-oita-2026-historical-control
+  title: Covariate-adaptive sample size re-estimation in historical control trials
+  section: conference-domestic
+  date: '2026-10-09'
+  order: 1
+  display-number: 17
+  citation-html: <u>Hanada, K.</u> (2026). Covariate-adaptive sample size re-estimation
+    in historical control trials. The 74th Oita Statistical Meeting.
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://researchmap.jp/k_hanada/presentations/55333180">event</a>]</span>
 - id: talk-jjss-2026-km-curves
   title: Meta-Analysis of Survival Functions Based on Kaplan-Meier Curves with Limited
     Risk Set Information
   section: conference-domestic
   date: '2026-09-07'
-  order: 1
+  order: 2
   display-number: 16
   citation-html: <u>Hanada, K.</u> (2026). Meta-Analysis of Survival Functions Based
     on Kaplan-Meier Curves with Limited Risk Set Information. <em>Japanese Joint Statistical
@@ -350,7 +420,7 @@
   title: Survival Meta-Analysis by Integrating Kaplan-Meier Curves
   section: conference-domestic
   date: '2026-06-06'
-  order: 2
+  order: 3
   display-number: 15
   citation-html: <u>Hanada, K.</u> (2026). Survival Meta-Analysis by Integrating Kaplan-Meier
     Curves. <em>40th Annual Meeting of the Japanese Society of Computational Statistics</em>.
@@ -361,7 +431,7 @@
     Models
   section: conference-domestic
   date: '2026-05-16'
-  order: 3
+  order: 4
   display-number: 14
   citation-html: <u>Hanada, K.</u>, Shimokawa, T., &amp; Maruo, K. (2026). Lossless
     One-Shot Federated Learning and Privacy Protection for Linear Mixed Models. <em>2026
@@ -372,7 +442,7 @@
   title: Differentially private distributed regression analysis for linear mixed models
   section: conference-domestic
   date: '2026-02-13'
-  order: 4
+  order: 5
   display-number: 13
   citation-html: <u>Hanada, K.</u> (2026). Differentially private distributed regression
     analysis for linear mixed models. The 73rd Oita Statistical Meeting.
@@ -382,7 +452,7 @@
   title: Inference for Generalized Linear Random-Effects Meta-Analysis with Few Studies
   section: conference-domestic
   date: '2025-11-28'
-  order: 5
+  order: 6
   display-number: 12
   citation-html: '<u>Hanada, K.</u>, &amp; Sugimoto, T. (2025). Inference for Generalized
     Linear Random-Effects Meta-Analysis with Few Studies. <em>KAKENHI Symposium: Comprehensive
@@ -393,7 +463,7 @@
   title: Generalized Linear Random-Effects Meta-Analysis with Few Studies
   section: conference-domestic
   date: '2025-09-09'
-  order: 6
+  order: 7
   display-number: 11
   citation-html: <u>Hanada, K.</u> (2025). Generalized Linear Random-Effects Meta-Analysis
     with Few Studies. <em>2025 Japanese Joint Statistical Meeting</em>.
@@ -403,7 +473,7 @@
   title: Use of Meta-Analysis for Treatment Effect Estimation in Clinical Trials
   section: conference-domestic
   date: '2025-05-15'
-  order: 7
+  order: 8
   display-number: 10
   citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2025). Use of Meta-Analysis
     for Treatment Effect Estimation in Clinical Trials. <em>2025 Annual Meeting of
@@ -415,7 +485,7 @@
     in Meta-Analysis and Its Application
   section: conference-domestic
   date: '2024-12-04'
-  order: 8
+  order: 9
   display-number: 9
   citation-html: <u>Hanada, K.</u>, &amp; Sugimoto, T. (2024). Joint Distribution
     of the Average Treatment Effect and Between-Study Variance in Meta-Analysis and
@@ -426,7 +496,7 @@
   title: Random Effect Restricted Mean Survival Time Model
   section: conference-domestic
   date: '2024-09-04'
-  order: 9
+  order: 10
   display-number: 8
   citation-html: <u>Hanada, K.</u>, &amp; Kojima, M. (2024). Random Effect Restricted
     Mean Survival Time Model. <em>2024 Japanese Joint Statistical Meeting</em>.
@@ -436,7 +506,7 @@
   title: Variance Estimation in Meta-Analysis with Few Studies
   section: conference-domestic
   date: '2024-05-24'
-  order: 10
+  order: 11
   display-number: 7
   citation-html: <u>Hanada, K.</u>, &amp; Sugimoto, T. (2024). Variance Estimation
     in Meta-Analysis with Few Studies. <em>38th Annual Meeting of the Japanese Society
@@ -448,7 +518,7 @@
     Outcomes
   section: conference-domestic
   date: '2023-12-09'
-  order: 11
+  order: 12
   display-number: 6
   citation-html: <u>Hanada, K.</u>, &amp; Sugimoto, T. (2023). Individual Participant
     Data Reconstruction and Meta-Analysis for Time-to-Event Outcomes. <em>5th Kagoshima
@@ -460,7 +530,7 @@
     (RMST)
   section: conference-domestic
   date: '2023-09-07'
-  order: 12
+  order: 13
   display-number: 5
   citation-html: <u>Hanada, K.</u>, Moriya, J., &amp; Kojima, M. (2023). Comparison
     of Covariate Adjustment Methods for Restricted Mean Survival Time (RMST). <em>2023
@@ -471,7 +541,7 @@
   title: Inference for Binary Meta-Analysis with Few Events
   section: conference-domestic
   date: '2022-12-10'
-  order: 13
+  order: 14
   display-number: 4
   citation-html: <u>Hanada, K.</u> (2022). Inference for Binary Meta-Analysis with
     Few Events. <em>3rd Kagoshima Data Science Symposium</em>.
@@ -481,7 +551,7 @@
   title: Non-Asymptotic Properties of Random-Effects Meta-Analysis with Few Studies
   section: conference-domestic
   date: '2019-11-30'
-  order: 14
+  order: 15
   display-number: 3
   citation-html: <u>Hanada, K.</u>, &amp; Sugimoto, T. (2019). Non-Asymptotic Properties
     of Random-Effects Meta-Analysis with Few Studies. <em>33rd Symposium of the Japanese
@@ -492,7 +562,7 @@
   title: Sampling Distribution in Random-Effects DerSimonian-Laird Stratified Analysis
   section: conference-domestic
   date: '2018-11-10'
-  order: 15
+  order: 16
   display-number: 2
   citation-html: <u>Hanada, K.</u>, &amp; Sugimoto, T. (2018). Sampling Distribution
     in Random-Effects DerSimonian-Laird Stratified Analysis. <em>32nd Symposium of
@@ -503,7 +573,7 @@
   title: Sampling Distribution in Random-Effects Stratified Analysis for Normal Populations
   section: conference-domestic
   date: '2018-02-08'
-  order: 16
+  order: 17
   display-number: 1
   citation-html: <u>Hanada, K.</u>, &amp; Sugimoto, T. (2018). Sampling Distribution
     in Random-Effects Stratified Analysis for Normal Populations. <em>57th Oita Statistical
@@ -522,23 +592,34 @@
     and reconstructed individual-participant-data meta-analysis for time-to-event
     outcomes.
   links-html: <span class="research-links">[<a href="https://shiga-u.repo.nii.ac.jp/records/2000320">paper</a>]</span>
+- id: software-meta-glmm
+  title: metaGLMM
+  section: software
+  date: '2026-09-12'
+  order: 1
+  display-number: 3
+  citation-html: '<u>Hanada, K.</u> (2026). metaGLMM. R package: Aggregate-Data Meta-Analysis
+    with Generalized Linear Mixed Models.'
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://github.com/keisuke-hanada/metaGLMM">GitHub</a>,
+    <a href="https://CRAN.R-project.org/package=metaGLMM">CRAN</a>]</span>
+- id: software-aedl
+  title: aedl
+  section: software
+  date: '2026-05-26'
+  order: 2
+  display-number: 2
+  citation-html: '<u>Hanada, K.</u> (2026). aedl. R package: Almost-Exact Inference
+    for the DerSimonian-Laird Test Statistic.'
+  description-html: ''
+  links-html: <span class="research-links">[<a href="https://cran.r-project.org/web/packages/aedl/">CRAN</a>]</span>
 - id: software-rmst-bayes-para
   title: rmstBayespara
   section: software
   date: '2024-07-04'
-  order: 1
-  display-number: 2
+  order: 3
+  display-number: 1
   citation-html: '<u>Hanada, K.</u> (2024). rmstBayespara. R package: Bayesian Restricted
     Mean Survival Time for Cluster Effect.'
   description-html: ''
   links-html: <span class="research-links">[<a href="https://cran.r-project.org/web/packages/rmstBayespara/">CRAN</a>]</span>
-- id: software-aedl
-  title: aedl
-  section: software
-  date: '2024-01-01'
-  order: 2
-  display-number: 1
-  citation-html: '<u>Hanada, K.</u> (2024). aedl. R package: Almost-Exact Inference
-    for the DerSimonian-Laird Test Statistic.'
-  description-html: ''
-  links-html: <span class="research-links">[<a href="https://cran.r-project.org/web/packages/aedl/">CRAN</a>]</span>

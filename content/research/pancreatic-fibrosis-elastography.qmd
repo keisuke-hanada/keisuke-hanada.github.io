@@ -1,0 +1,17 @@
+---
+id: pancreatic-fibrosis-elastography
+record-type: research
+kind: publication
+status: published
+category: clinical
+language: en
+researchmap-id: 55186649
+date: 2026-10-05
+year: 2026
+title-en: "EUS Shear Wave Elastography for Assessing Pancreatic Fibrosis: An Exploratory Study of Its Histological Correlation"
+authors-en: "Nakahata, A., Yamashita, Y., Kojima, F., Sugihara, Y., Ishihara, T., Morishita, H., Shishimoto, T., Kawaji, Y., Tamura, T., Itonaga, M., Ashida, R., Murata, S. I., {self}, Takeuchi, A., Shimizu, A., Kawai, M., & Kitano, M."
+publication-en: "*Digestive Endoscopy*, 38(10), e70308"
+channels: [research, cv]
+links:
+  doi: https://doi.org/10.1111/den.70308
+---

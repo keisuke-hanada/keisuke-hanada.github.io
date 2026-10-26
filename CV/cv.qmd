@@ -1,7 +1,7 @@
 ---
 title: "Curriculum Vitae"
 author: "Keisuke Hanada"
-date: "2026-09-10"
+date: "2026-10-26"
 format:
   pdf:
     pdf-engine: lualatex
@@ -63,6 +63,7 @@ output-file: "cv.pdf"
   - Journal of the Japan Statistical Society, Japanese Issue
   - BMC Medical Research Methodology
   - Research Synthesis Methods
+  - Proceedings of the Institute of Statistical Mathematics
 
 ## Research Publications
 
@@ -80,20 +81,25 @@ output-file: "cv.pdf"
 
 ### Clinical Research
 
-1. Hirano, S., \underline{Hanada, K.}, & Maeda, H. (2026). Race and trial region changes in cancer clinical trials between 2013 and 2024. *Frontiers in Medicine*, 13, 1894533. [[paper](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1894533/full), [DOI](https://doi.org/10.3389/fmed.2026.1894533)]
-2. Tamura, T., Matsumori, T., Nishikawa, Y., Kitagawa, K., Nagai, M., Shimizu, A., Matsumoto, I., Masuda, A., Sakai, A., Yamai, T., Tomokuni, A., Ikeura, T., Ito, T., Doi, T., Miyake, H., Maruyama, H., Ishikawa-Kakiya, Y., Ogura, T., Ueno, S., Shiomi, H., Tsujimoto, A., Shintani, S., Ikeda, T., Uenoyama, Y., Emori, T., Shimatani, M., \underline{Hanada, K.}, Kitano, M., & Takenaka, M. (2026). Impact of Stent Type on Surgical Outcomes in Pancreatic Cancer Patients Undergoing Preoperative Biliary Drainage. *Digestive Endoscopy*, 38(7). [[paper](https://onlinelibrary.wiley.com/doi/10.1111/den.70229), [DOI](https://doi.org/10.1111/den.70229)]
-3. Sagan, K., Kojima, F., Matsuzaki, I., \underline{Hanada, K.}, Musangile, F. Y., Nakamoto, T., Hayashi, H., Ohe, C., Ohashi, R., Nagashima, Y., Kohjimoto, Y., & Murata, S. I. (2026). Clear Cell Papillary Renal Cell Tumor Revisited: Comparison of Histologic and Immunohistochemical Profiles in Relation to VHL Allelic Status. *The American Journal of Surgical Pathology*.
-4. Nakayama, Y., Kume, K., Baba, T., Ayaki, T., \underline{Hanada, K.}, Miyamoto, K., Inoue, N., Kawakami, H., & Ito, H. (2026). Neuropathological and Molecular Features Associated With a Heterozygous DNAJC7 Mutation in Amyotrophic Lateral Sclerosis. *Neuropathology and Applied Neurobiology*, 52(4), e70086.
-5. Kitadani, J., Hayata, K., Goda, T., Tominaga, S., Fukuda, N., Nakai, T., Nagano, S., \underline{Hanada, K.}, & Kawai, M. (2026). Impact of intraoperative nerve integrity monitoring on recurrent laryngeal nerve paralysis in minimally invasive esophagectomy for esophageal cancer: a propensity score-matched analysis. *Surgical Endoscopy*, 1-10.
-6. Itonaga, M., Ashida, R., Tamura, T., Yamashita, Y., Kawaji, Y., Shishimoto, T., Morishita, M., \underline{Hanada, K.}, Kojima, F., & Kitano, M. (2026). Comparison of Nanoliposomal Irinotecan Plus Fluorouracil/Leucovorin and S-1, Irinotecan, and Oxaliplatin as Second-Line Chemotherapy After Gemcitabine Plus Nab-Paclitaxel for Unresectable Pancreatic Cancer. *Journal of Hepato-Biliary-Pancreatic Sciences*, 1-11.
-7. Hirano, S., \underline{Hanada, K.}, & Maeda, H. (2025). Potential surrogate endpoint for B-cell hematologic malignancy: A systematic review and meta-analysis. *Scientific Reports*, 15, 19300. [[paper](https://www.nature.com/articles/s41598-025-05053-6)]
+1. Nakahata, A., Yamashita, Y., Kojima, F., Sugihara, Y., Ishihara, T., Morishita, H., Shishimoto, T., Kawaji, Y., Tamura, T., Itonaga, M., Ashida, R., Murata, S. I., \underline{Hanada, K.}, Takeuchi, A., Shimizu, A., Kawai, M., & Kitano, M. (2026). EUS Shear Wave Elastography for Assessing Pancreatic Fibrosis: An Exploratory Study of Its Histological Correlation. *Digestive Endoscopy*, 38(10), e70308. [[DOI](https://doi.org/10.1111/den.70308)]
+2. Nagano, S., Kitadani, J., Hayata, K., Goda, T., Tominaga, S., Nakai, T., Fukuda, N., \underline{Hanada, K.}, & Kawai, M. (2026). Hill Classification Predicts Postoperative Pneumonia After Minimally Invasive Distal Gastrectomy for Gastric Cancer. *World Journal of Surgery*. [[DOI](https://doi.org/10.1002/wjs.70576)]
+3. Hirano, S., \underline{Hanada, K.}, & Maeda, H. (2026). Race and trial region changes in cancer clinical trials between 2013 and 2024. *Frontiers in Medicine*, 13, 1894533. [[paper](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1894533/full), [DOI](https://doi.org/10.3389/fmed.2026.1894533)]
+4. Tamura, T., Matsumori, T., Nishikawa, Y., Kitagawa, K., Nagai, M., Shimizu, A., Matsumoto, I., Masuda, A., Sakai, A., Yamai, T., Tomokuni, A., Ikeura, T., Ito, T., Doi, T., Miyake, H., Maruyama, H., Ishikawa-Kakiya, Y., Ogura, T., Ueno, S., Shiomi, H., Tsujimoto, A., Shintani, S., Ikeda, T., Uenoyama, Y., Emori, T., Shimatani, M., \underline{Hanada, K.}, Kitano, M., & Takenaka, M. (2026). Impact of Stent Type on Surgical Outcomes in Pancreatic Cancer Patients Undergoing Preoperative Biliary Drainage. *Digestive Endoscopy*, 38(7). [[paper](https://onlinelibrary.wiley.com/doi/10.1111/den.70229), [DOI](https://doi.org/10.1111/den.70229)]
+5. Sagan, K., Kojima, F., Matsuzaki, I., \underline{Hanada, K.}, Musangile, F. Y., Nakamoto, T., Hayashi, H., Ohe, C., Ohashi, R., Nagashima, Y., Kohjimoto, Y., & Murata, S. I. (2026). Clear Cell Papillary Renal Cell Tumor Revisited: Comparison of Histologic and Immunohistochemical Profiles in Relation to VHL Allelic Status. *The American Journal of Surgical Pathology*.
+6. Nakayama, Y., Kume, K., Baba, T., Ayaki, T., \underline{Hanada, K.}, Miyamoto, K., Inoue, N., Kawakami, H., & Ito, H. (2026). Neuropathological and Molecular Features Associated With a Heterozygous DNAJC7 Mutation in Amyotrophic Lateral Sclerosis. *Neuropathology and Applied Neurobiology*, 52(4), e70086.
+7. Kitadani, J., Hayata, K., Goda, T., Tominaga, S., Fukuda, N., Nakai, T., Nagano, S., \underline{Hanada, K.}, & Kawai, M. (2026). Impact of intraoperative nerve integrity monitoring on recurrent laryngeal nerve paralysis in minimally invasive esophagectomy for esophageal cancer: a propensity score-matched analysis. *Surgical Endoscopy*, 1-10.
+8. Itonaga, M., Ashida, R., Tamura, T., Yamashita, Y., Kawaji, Y., Shishimoto, T., Morishita, M., \underline{Hanada, K.}, Kojima, F., & Kitano, M. (2026). Comparison of Nanoliposomal Irinotecan Plus Fluorouracil/Leucovorin and S-1, Irinotecan, and Oxaliplatin as Second-Line Chemotherapy After Gemcitabine Plus Nab-Paclitaxel for Unresectable Pancreatic Cancer. *Journal of Hepato-Biliary-Pancreatic Sciences*, 1-11.
+9. Hirano, S., \underline{Hanada, K.}, & Maeda, H. (2025). Potential surrogate endpoint for B-cell hematologic malignancy: A systematic review and meta-analysis. *Scientific Reports*, 15, 19300. [[paper](https://www.nature.com/articles/s41598-025-05053-6)]
 
 ### Submitted Manuscripts / Preprints
 
-1. \underline{Hanada, K.}, & Kojima, M. (2026). Covariate-Adaptive Sample Size Re-estimation for Population-Standardized Historical Control Designs in Single-Arm Trials. *arXiv preprint* arXiv:2607.25159, submitted. [[arXiv](https://arxiv.org/abs/2607.25159)]
-2. \underline{Hanada, K.}, Shimokawa, T., & Maruo, K. (2026). Differentially Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood Reconstruction. *arXiv preprint* arXiv:2604.00410, submitted. [[arXiv](https://arxiv.org/abs/2604.00410)]
-3. Kojima, M., \underline{Hanada, K.}, & Sato, A. (2025). A Clustering Approach for Basket Trials Based on Treatment Response Trajectories. *arXiv preprint* arXiv:2511.09890, submitted. [[arXiv](https://arxiv.org/abs/2511.09890)]
-4. \underline{Hanada, K.}, & Kojima, M. (2024). Bayesian Parametric Methods for Deriving Distribution of Restricted Mean Survival Time. *arXiv preprint* arXiv:2406.06071, submitted. [[arXiv](https://arxiv.org/abs/2406.06071)]
+1. \underline{Hanada, K.} (2026). Functional meta-analysis of survival curves across reporting formats and time points. *arXiv preprint* arXiv:2610.27601. [[arXiv](https://arxiv.org/abs/2610.27601)]
+2. \underline{Hanada, K.}, & Futami, F. (2026). Noisy-Label Calibration with Multiple Unreliable Labels. *arXiv preprint* arXiv:2610.19543. [[arXiv](https://arxiv.org/abs/2610.19543)]
+3. Maruo, K., Ishii, R., Yamaguchi, Y., \underline{Hanada, K.}, Isogawa, N., & Gosho, M. (2026). Validity of MMRM-based hypothesis testing under missing-not-at-random mechanisms. *arXiv preprint* arXiv:2609.22686. [[arXiv](https://arxiv.org/abs/2609.22686)]
+4. \underline{Hanada, K.}, & Kojima, M. (2026). Covariate-Adaptive Sample Size Re-estimation for Population-Standardized Historical Control Designs in Single-Arm Trials. *arXiv preprint* arXiv:2607.25159, submitted. [[arXiv](https://arxiv.org/abs/2607.25159)]
+5. \underline{Hanada, K.}, Shimokawa, T., & Maruo, K. (2026). Differentially Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood Reconstruction. *arXiv preprint* arXiv:2604.00410, submitted. [[arXiv](https://arxiv.org/abs/2604.00410)]
+6. Kojima, M., \underline{Hanada, K.}, & Sato, A. (2025). A Clustering Approach for Basket Trials Based on Treatment Response Trajectories. *arXiv preprint* arXiv:2511.09890, submitted. [[arXiv](https://arxiv.org/abs/2511.09890)]
+7. \underline{Hanada, K.}, & Kojima, M. (2024). Bayesian Parametric Methods for Deriving Distribution of Restricted Mean Survival Time. *arXiv preprint* arXiv:2406.06071, submitted. [[arXiv](https://arxiv.org/abs/2406.06071)]
 
 ### Conference Presentations (International)
 
@@ -105,27 +111,28 @@ output-file: "cv.pdf"
 
 ### Conference Presentations (JPN Domestic)
 
-1. \underline{Hanada, K.} (2026). Meta-Analysis of Survival Functions Based on Kaplan-Meier Curves with Limited Risk Set Information. *Japanese Joint Statistical Meeting 2026*. [[event](https://researchmap.jp/k_hanada/presentations/54889837)]
-2. \underline{Hanada, K.} (2026). Survival Meta-Analysis by Integrating Kaplan-Meier Curves. *40th Annual Meeting of the Japanese Society of Computational Statistics*. [[event](https://jscs.jp/conf-taikai40/)]
-3. \underline{Hanada, K.}, Shimokawa, T., & Maruo, K. (2026). Lossless One-Shot Federated Learning and Privacy Protection for Linear Mixed Models. *2026 Annual Meeting of the Biometric Society of Japan*. [[event](https://biometrics.ywstat.jp/2026/)]
-4. \underline{Hanada, K.} (2026). Differentially private distributed regression analysis for linear mixed models. The 73rd Oita Statistical Meeting. [[event](https://www.jp-css.com/danwa/p_73.html)]
-5. \underline{Hanada, K.}, & Sugimoto, T. (2025). Inference for Generalized Linear Random-Effects Meta-Analysis with Few Studies. *KAKENHI Symposium: Comprehensive Exploration of Cross-Disciplinary Foundations and Practices in Data Science*. [[oral](/files/kaken-prof-naito.pdf)]
-6. \underline{Hanada, K.} (2025). Generalized Linear Random-Effects Meta-Analysis with Few Studies. *2025 Japanese Joint Statistical Meeting*.
-7. \underline{Hanada, K.}, & Kojima, M. (2025). Use of Meta-Analysis for Treatment Effect Estimation in Clinical Trials. *2025 Annual Meeting of the Biometric Society of Japan*.
-8. \underline{Hanada, K.}, & Sugimoto, T. (2024). Joint Distribution of the Average Treatment Effect and Between-Study Variance in Meta-Analysis and Its Application. *7th Kagoshima Data Science Symposium*.
-9. \underline{Hanada, K.}, & Kojima, M. (2024). Random Effect Restricted Mean Survival Time Model. *2024 Japanese Joint Statistical Meeting*.
-10. \underline{Hanada, K.}, & Sugimoto, T. (2024). Variance Estimation in Meta-Analysis with Few Studies. *38th Annual Meeting of the Japanese Society of Computational Statistics*.
-11. \underline{Hanada, K.}, & Sugimoto, T. (2023). Individual Participant Data Reconstruction and Meta-Analysis for Time-to-Event Outcomes. *5th Kagoshima Data Science Symposium*.
-12. \underline{Hanada, K.}, Moriya, J., & Kojima, M. (2023). Comparison of Covariate Adjustment Methods for Restricted Mean Survival Time (RMST). *2023 Japanese Joint Statistical Meeting*.
-13. \underline{Hanada, K.} (2022). Inference for Binary Meta-Analysis with Few Events. *3rd Kagoshima Data Science Symposium*.
-14. \underline{Hanada, K.}, & Sugimoto, T. (2019). Non-Asymptotic Properties of Random-Effects Meta-Analysis with Few Studies. *33rd Symposium of the Japanese Society of Computational Statistics*.
-15. \underline{Hanada, K.}, & Sugimoto, T. (2018). Sampling Distribution in Random-Effects DerSimonian-Laird Stratified Analysis. *32nd Symposium of the Japanese Society of Computational Statistics*.
-16. \underline{Hanada, K.}, & Sugimoto, T. (2018). Sampling Distribution in Random-Effects Stratified Analysis for Normal Populations. *57th Oita Statistical Meeting*.
+1. \underline{Hanada, K.} (2026). Covariate-adaptive sample size re-estimation in historical control trials. The 74th Oita Statistical Meeting. [[event](https://researchmap.jp/k_hanada/presentations/55333180)]
+2. \underline{Hanada, K.} (2026). Meta-Analysis of Survival Functions Based on Kaplan-Meier Curves with Limited Risk Set Information. *Japanese Joint Statistical Meeting 2026*. [[event](https://researchmap.jp/k_hanada/presentations/54889837)]
+3. \underline{Hanada, K.} (2026). Survival Meta-Analysis by Integrating Kaplan-Meier Curves. *40th Annual Meeting of the Japanese Society of Computational Statistics*. [[event](https://jscs.jp/conf-taikai40/)]
+4. \underline{Hanada, K.}, Shimokawa, T., & Maruo, K. (2026). Lossless One-Shot Federated Learning and Privacy Protection for Linear Mixed Models. *2026 Annual Meeting of the Biometric Society of Japan*. [[event](https://biometrics.ywstat.jp/2026/)]
+5. \underline{Hanada, K.} (2026). Differentially private distributed regression analysis for linear mixed models. The 73rd Oita Statistical Meeting. [[event](https://www.jp-css.com/danwa/p_73.html)]
+6. \underline{Hanada, K.}, & Sugimoto, T. (2025). Inference for Generalized Linear Random-Effects Meta-Analysis with Few Studies. *KAKENHI Symposium: Comprehensive Exploration of Cross-Disciplinary Foundations and Practices in Data Science*. [[oral](/files/kaken-prof-naito.pdf)]
+7. \underline{Hanada, K.} (2025). Generalized Linear Random-Effects Meta-Analysis with Few Studies. *2025 Japanese Joint Statistical Meeting*.
+8. \underline{Hanada, K.}, & Kojima, M. (2025). Use of Meta-Analysis for Treatment Effect Estimation in Clinical Trials. *2025 Annual Meeting of the Biometric Society of Japan*.
+9. \underline{Hanada, K.}, & Sugimoto, T. (2024). Joint Distribution of the Average Treatment Effect and Between-Study Variance in Meta-Analysis and Its Application. *7th Kagoshima Data Science Symposium*.
+10. \underline{Hanada, K.}, & Kojima, M. (2024). Random Effect Restricted Mean Survival Time Model. *2024 Japanese Joint Statistical Meeting*.
+11. \underline{Hanada, K.}, & Sugimoto, T. (2024). Variance Estimation in Meta-Analysis with Few Studies. *38th Annual Meeting of the Japanese Society of Computational Statistics*.
+12. \underline{Hanada, K.}, & Sugimoto, T. (2023). Individual Participant Data Reconstruction and Meta-Analysis for Time-to-Event Outcomes. *5th Kagoshima Data Science Symposium*.
+13. \underline{Hanada, K.}, Moriya, J., & Kojima, M. (2023). Comparison of Covariate Adjustment Methods for Restricted Mean Survival Time (RMST). *2023 Japanese Joint Statistical Meeting*.
+14. \underline{Hanada, K.} (2022). Inference for Binary Meta-Analysis with Few Events. *3rd Kagoshima Data Science Symposium*.
+15. \underline{Hanada, K.}, & Sugimoto, T. (2019). Non-Asymptotic Properties of Random-Effects Meta-Analysis with Few Studies. *33rd Symposium of the Japanese Society of Computational Statistics*.
+16. \underline{Hanada, K.}, & Sugimoto, T. (2018). Sampling Distribution in Random-Effects DerSimonian-Laird Stratified Analysis. *32nd Symposium of the Japanese Society of Computational Statistics*.
+17. \underline{Hanada, K.}, & Sugimoto, T. (2018). Sampling Distribution in Random-Effects Stratified Analysis for Normal Populations. *57th Oita Statistical Meeting*.
 
 ### Software
 
-1. \underline{Hanada, K.} (2026). metaGLMM. R package: meta-analysis using generalized linear mixed-effects models with aggregate data. [[GitHub](https://github.com/keisuke-hanada/metaGLMM)]
-2. \underline{Hanada, K.} (2024). rmstBayespara. R package: Bayesian Restricted Mean Survival Time for Cluster Effect. [[CRAN](https://cran.r-project.org/web/packages/rmstBayespara/)]
-3. \underline{Hanada, K.} (2024). aedl. R package: Almost-Exact Inference for the DerSimonian-Laird Test Statistic. [[CRAN](https://cran.r-project.org/web/packages/aedl/)]
+1. \underline{Hanada, K.} (2026). metaGLMM. R package: Aggregate-Data Meta-Analysis with Generalized Linear Mixed Models. [[GitHub](https://github.com/keisuke-hanada/metaGLMM), [CRAN](https://CRAN.R-project.org/package=metaGLMM)]
+2. \underline{Hanada, K.} (2026). aedl. R package: Almost-Exact Inference for the DerSimonian-Laird Test Statistic. [[CRAN](https://cran.r-project.org/web/packages/aedl/)]
+3. \underline{Hanada, K.} (2024). rmstBayespara. R package: Bayesian Restricted Mean Survival Time for Cluster Effect. [[CRAN](https://cran.r-project.org/web/packages/rmstBayespara/)]
 4. \underline{Hanada, K.} (2024). metaMest. R package: meta-analysis using an M-estimator-based approach. [[GitHub](https://github.com/keisuke-hanada/metaMest)]
 

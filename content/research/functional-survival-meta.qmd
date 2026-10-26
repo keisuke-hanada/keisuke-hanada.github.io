@@ -1,0 +1,16 @@
+---
+id: functional-survival-meta
+record-type: research
+kind: preprint
+status: preprint
+category: methodological
+language: en
+date: 2026-10-20
+year: 2026
+title-en: Functional meta-analysis of survival curves across reporting formats and time points
+authors-en: "{self}"
+publication-en: "*arXiv preprint* arXiv:2610.27601"
+channels: [research, cv]
+links:
+  arxiv: https://arxiv.org/abs/2610.27601
+---

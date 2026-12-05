@@ -44,7 +44,9 @@ format:
     theme: cosmo
     css: styles.css
     html-math-method: plain
-    include-in-header: _includes/rss.html
+    include-in-header:
+      - _includes/rss.html
+      - _includes/branding.html
     include-before-body: _includes/site-banner.html
     include-after-body: _includes/language-nav.html
     toc: true

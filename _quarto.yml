@@ -14,6 +14,7 @@ project:
 
 website:
   title: "keisuke-hanada"
+  favicon: files/branding/hanada_favicon_blue.png
   site-url: https://keisuke-hanada.github.io
   site-path: "/"
   google-analytics: "G-80RE24GCEC"
@@ -44,5 +45,6 @@ format:
     css: styles.css
     html-math-method: plain
     include-in-header: _includes/rss.html
+    include-before-body: _includes/site-banner.html
     include-after-body: _includes/language-nav.html
     toc: true

@@ -32,6 +32,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../files/branding/hanada_favicon_blue.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -170,6 +171,18 @@ gtag('config', 'G-80RE24GCEC', { 'anonymize_ip': true});
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<div class="site-banner">
+  <a href="../index.html" class="site-banner-home">
+    <img src="../files/branding/hanada_header.png" width="1500" height="313" alt="Keisuke Hanada — 花田圭佑" fetchpriority="high">
+  </a>
+</div>
+<script>
+(() => {
+  const banner = document.querySelector(".site-banner");
+  const header = document.getElementById("quarto-header");
+  if (banner && header) header.after(banner);
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -291,6 +304,10 @@ gtag('config', 'G-80RE24GCEC', { 'anonymize_ip': true});
   const brand = document.querySelector("#quarto-header .navbar-brand");
 
   if (brand) brand.href = "/ja/index.html";
+
+  const banner = document.querySelector(".site-banner-home");
+
+  if (banner) banner.href = "/ja/index.html";
 
 })();
 

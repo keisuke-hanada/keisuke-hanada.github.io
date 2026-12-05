@@ -1,3 +1,23 @@
+.site-banner {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.site-banner-home {
+  display: block;
+}
+
+.site-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.site-banner-home:focus-visible {
+  outline: 3px solid #2359ad;
+  outline-offset: -3px;
+}
+
 .quarto-listing .listing-date {
   color: #555;
   font-size: 0.95rem;

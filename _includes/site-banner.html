@@ -1,0 +1,13 @@
+<div class="site-banner">
+  <a href="/index.html" class="site-banner-home">
+    <img src="/files/branding/hanada_header.png" width="1500" height="313"
+         alt="Keisuke Hanada — 花田圭佑" fetchpriority="high">
+  </a>
+</div>
+<script>
+(() => {
+  const banner = document.querySelector(".site-banner");
+  const header = document.getElementById("quarto-header");
+  if (banner && header) header.after(banner);
+})();
+</script>
